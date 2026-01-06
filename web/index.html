@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script type="module" src="./assets/packages/model_viewer_plus/assets/model-viewer.min.js" defer></script>
+  
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="abc123XYZ456..." />
+
+
+  <!-- Basic Meta -->
+  <meta name="description" content="Explore India's top destinations, heritage sites, and hidden gems with the Indian Tourist Guide. Plan your next journey across India's diverse culture and beauty." />
+  <meta name="keywords" content="India tourism, Indian tourist guide, travel India, Indian heritage, Indian vacation, Indian destinations, India travel places" />
+  <meta name="author" content="Indian Tourist Guide Team" />
+
+  <!-- iOS meta -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Indian Tourist Guide">
+
+  <!-- SEO Title -->
+  <title>Indian Tourist Guide - Explore India</title>
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Indian Tourist Guide - Explore India" />
+  <meta property="og:image" content="https://tourist-mauve.vercel.app/icons/og-image.jpg" />
+  <meta property="og:url" content="https://tourist-mauve.vercel.app/" />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Indian Tourist Guide - Explore India">
+  <meta name="twitter:description" content="Explore India's top destinations and cultural treasures.">
+  <meta name="twitter:image" content="https://tourist-mauve.vercel.app/icons/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="icons/app_icon.png" type="image/png" />
+
+  <!-- Web App Manifest -->
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+  <!-- 3D Model -->
+  <model-viewer
+    src="/model.glb"
+    alt="Gate of India 3D Model"
+    ar
+    camera-controls
+    auto-rotate
+    style="background-color: #eee; width: 100%; height: 400px;">
+  </model-viewer>
+
+  <!-- Background Audio -->
+  <audio autoplay loop controls>
+    <source src="/audio.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Flutter App Bootstrap -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
